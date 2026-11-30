@@ -1,0 +1,57 @@
+/* Add your CSS here to style the photography portfolio*/
+
+/* Go here to get fonts: https://fonts.google.com/*/
+/* Select a font, and copy it's @import statement. Paste at the top of this file.*/
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+J+Guides:ital@0;1&family=Roboto+Slab:wght@100..900&display=swap');
+/* Flexbox cheat sheet: https://flexbox.malven.co/*/
+
+/* normalizing or ressetting CSS */
+/* select everything with * and remove margins */
+*{
+    margin: 0;
+}
+
+
+h1{
+    font-family: "Playwrite GB J Guides";
+    text-align: center;
+    font-size: 3em;
+
+}
+
+h2{
+    font-family: "Roboto Slab";
+    text-align: center;
+}
+
+nav{
+    background-color: #5d6140;
+    height: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-bottom: 10px;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5em;
+    text-align: center;
+    line-height: 2em;
+}
+nav a:hover{
+    color:#ffffff
+}
+img{
+    max-width: 200px;
+
+}
+#img-container{
+    display:flex;
+    flex-direction: column;
+    max-height: 1400px;
+    flex-wrap: wrap;
+    margin-left: 23%;
+    margin-right: 23%;
+    gap: 10px;
+}

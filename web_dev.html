@@ -4,24 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
     <link rel="script" href="scripts.js">
 </head>
 <body>
     <header>
         <img src="images/logo-colored.png" alt="" id="header_logo">
     </header>
-    <nav>
-        <a href="index.html" id="homeLink">Home</a>
-        <a href="web_dev.html" id="webLink">Web Dev</a>
-        <a href="programming.html" id="programmingLink">Programming</a>
-        <a href="engineering.html" id="engineeringLink">Engineering</a>
-        <a href="hobbies.html" id="hobbyLink">Hobbies/Personal</a>
-        <a href="about_me.html" id="aboutLink">About Me</a>
-    </nav>
+    <div id="navDiv">
+        <nav>
+            <a href="index.html" id="homeLink">Home</a>
+            <a href="web_dev.html" id="webLink">Web Dev</a>
+            <a href="programming.html" id="programmingLink">Programming</a>
+            <a href="engineering.html" id="engineeringLink">Engineering</a>
+            <a href="hobbies.html" id="hobbyLink">Hobbies/Personal</a>
+            <a href="about_me.html" id="aboutLink">About Me</a>
+        </nav>
+    </div>
     <!-- main content div: -->
     <div class = "body">
-        <h1>Behold: My Web Development Projects!</h1>
+        <h1 id="webDev_h1">Behold: My Web Development Projects!</h1>
+        <main id="gallery">
+            <div class="box-content" id="ApostlePreview">1: Apostle ICE Challenge</div>
+            <div class="box-content" id="FavoriteDevo">Favorite Devotional ICE Challenge</div>
+            <div class="box-content" id="gridFlag">Flag Grid ICE Challenge</div>
+            <div class="box-content" id="prophetCard">Prophet Card ICE Challenge</div>
+            <div class="box-content" id="positioningPractice">Grid Positioning ICE Challenge</div>
+            <div class="box-content" id="galleryPractice">Image Gallery ICE Challenge</div>
+        </div>
     </div>
     <footer>
 
