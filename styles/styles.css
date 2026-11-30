@@ -1,7 +1,9 @@
+/* header and nav bar */
 #header_logo{
     max-width: 200px;
     max-height: 200px;
 }
+
 header{
     display: flex;
     align-items: center;
@@ -15,6 +17,12 @@ h1{
     padding-top: 10px;
 }
 
+#navDiv{
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: #909090;
+}
+
 nav{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
@@ -23,6 +31,8 @@ nav{
     height: 40px;
     padding-bottom: 0;
     margin-bottom: 0;
+    margin-left: 10px;
+    margin-right:10px;
 }
 
 a{
@@ -34,12 +44,22 @@ a{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
+/* General Design */
+.body{
+    background-color: #909090;
+    height: 5000px;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+/* Main Page */
 #homeLink{
     grid-column: 1/2;
     grid-row: 2/3;
     text-align: center;
 }
 
+/* Web Dev Page */
 #webLink{
     grid-column: 2/3;
     grid-row: 2/3;
@@ -47,6 +67,36 @@ a{
 
 }
 
+.box-content{
+    background-color: lightgray;
+    width:200px;
+    height:200px;
+    color: #000000;
+    border-radius: 15%;
+    padding:5%;
+    transition: box-shadow 0.2s ease-in, scale 0.1s ease-in, transform 0.1s ease-in;
+}
+
+.box-content:hover{
+    transform: translateY(-5%);
+    box-shadow: 8px 8px 10px #000000;
+    scale: 1.1;
+}
+
+#gallery{
+    margin-top: 10px;
+    display:grid;
+    grid-template-columns: 33% 33% 33%;
+    gap: 10px;
+    justify-items: center;
+}
+
+#webDev_h1{
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+/* Programming Page */
 #programmingLink{
     grid-column: 3/4;
     grid-row: 2/3;
@@ -54,27 +104,23 @@ a{
 
 }
 
+/* Engineering Page */
 #engineeringLink{
     grid-column: 4/5;
     grid-row: 2/3;
     text-align: center;
 }
 
+/* Hobby Page */
 #hobbyLink{
     grid-column: 5/6;
     grid-row: 2/3;
     text-align: center;
 }
 
+/* about me page */
 #aboutLink{
     grid-column: 6/7;
     grid-row: 2/3;
     text-align: center;
-}
-
-.body{
-    background-color: #909090;
-    height: 5000px;
-    padding-top: 0;
-    margin-top: 0;
 }
