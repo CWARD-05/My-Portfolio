@@ -96,6 +96,49 @@ a{
     padding-top: 25px;
     padding-bottom: 25px;
 }
+
+#ApostlePreview{
+    background-image: url("../images/apostle-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#FavoriteDevo{
+    background-image: url("../images/devo-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#gridFlag{
+    background-image: url("../images/flags-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#prophetCard{
+    background-image: url("../images/oaks-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#positioningPractice{
+    background-image: url("../images/grid-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#galleryPractice{
+    background-image: url("../images/gallery-img.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 /* Programming Page */
 #programmingLink{
     grid-column: 3/4;
