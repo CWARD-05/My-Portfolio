@@ -382,14 +382,6 @@ def badge():
 
 # wordle
 def wordle():
-    # ANSI escape codes for colors
-    RED = "\033[31m"
-    GREEN = "\033[32m"
-    YELLOW = "\033[33m"
-    BLUE = "\033[34m"
-    RESET = "\033[0m"  # Resets the terminal color back to default
-
-
     secret_word = 'wrong'
     guess = None
     letters_correct = 0
@@ -417,13 +409,13 @@ def wordle():
                 
                 if guess[i]==secret_word[i]:
                     letter = guess[i]
-                    print(f"\033[32m{letter.upper()}\033[0m",end='')
+                    print(f"{letter.upper()}",end='')
                     right_letter = True
                     x+=1
                     letters_correct +=1
                 elif guess[i]==secret_word[x]:
                     letter = guess[i]
-                    print(f"\033[33m{letter.lower()}\033[0m",end='')
+                    print(f"{letter.lower()}",end='')
                     right_letter = True
                     x+=1
                 else:
