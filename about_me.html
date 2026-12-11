@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="styles/styles.css">
-    <link rel="script" href="scripts.js">
+    <script src="scripts.js" defer></script>
 </head>
 <body>
     <header>
@@ -22,11 +22,80 @@
         </nav>
     </div>
     <!-- main content div: -->
+    <div id="scroll_text_box">
+        <img src="icons/downward_arrow.png" class="arrow_down">
+        <h1 id="scroll_text">Scroll Down</h1>
+        <img src="icons/downward_arrow.png" alt="" class="arrow_down">
+    </div>
     <div class = "body">
-        <h1>All About Me!</h1>
+        <section class="descriptor-scroll">
+            <div class="descriptor-stage">
+                <div class="descriptor-word">
+                    <h1 id="word1">Creator</h1>
+                </div>
+
+                <div class="descriptor-word">
+                    <h1 id="word2">Innovator</h1>
+                </div>
+
+                <div class="descriptor-word">
+                    <h1 id="word3">Designer</h1>
+                </div>
+
+                <div class="descriptor-word">
+                    <h1 id="word4">Dreamer</h1>
+                </div>
+
+                <div class="descriptor-word">
+                    <h1 id="word5">&lt;Programmer&gt;</h1>
+                </div>
+
+                <div class="descriptor-word">
+                    <h1 id="word6">Engineer</h1>
+                </div>
+            </div>
+        </section>
+        <div id="about_me_box">
+            <div id="about_me_img_box">
+                <img src="images/about_me_img.jpg" id="about_me_img">
+            </div>
+            <div id="about_me_text_box">
+                <p>all about me here</p>
+            </div>
+        </div>
     </div>
     <footer>
-
+        <div id="footer_box">
+            <div id="contact_info_box">
+                <div id="contact_text">
+                    <h1 id="contact_me"></h1>
+                </div>
+                <div id="contact_links">
+                    <div id="linkedin" class="link">
+                        <img src="icons/linkedin.png" class="link_icon">
+                    </div>
+                    <div id="instagram" class="link">
+                        <img src="icons/instagram.png" class="link_icon">
+                    </div>
+                    <div id="facebook" class="link">
+                        <img src="icons/facebook.png" class="link_icon">
+                    </div>
+                    <div id="youtube" class="link">
+                        <img src="icons/youtube.png" class="link_icon">
+                    </div>
+                    <div id="email" class="link">
+                        <img src="icons/mail.png" class="link_icon">
+                    </div>
+                </div>
+                <div id="contact_info">
+                    <!-- <p id="contact_email" class="contact">totallyreal@anemail.edu</p>
+                    <p id="contact_address" class="contact">100 Real Address Ln, America City, Ciegelandia</p> -->
+                </div>
+            </div>
+            <div id="copyright_box">
+                <p class="copyright_text">CJ Ward &copy Copyright 2026</p>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
