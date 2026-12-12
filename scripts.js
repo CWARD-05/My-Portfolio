@@ -49,10 +49,12 @@ emailLink.addEventListener("click", () => {
     window.location.href = "https://www.gmail.com/";
     console.log("Clicked IMG");
 });
-aboutBtn.addEventListener("click", () => {
-    window.location.href = "about_me.html";
-    console.log("Clicked IMG");
-});
+if (aboutBtn) {
+    aboutBtn.addEventListener("click", () => {
+        window.location.href = "about_me.html";
+        console.log("Clicked IMG");
+    });
+}
 
 ApostlePreview.addEventListener("click", () => {
     window.location.href = "web_dev_pages/apostles.html";
